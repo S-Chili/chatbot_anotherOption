@@ -1,0 +1,13 @@
+{
+  "labels":[
+    "weather_query",
+    "support_request",
+    "farewell",
+    "thanks",
+    "greeting",
+    "location_query",
+    "joke_request"
+  ],
+  "threshold":0.5,
+  "positive_label":null
+}
